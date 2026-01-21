@@ -2,6 +2,10 @@
 
 这是一个基于 LangChain 和 LangGraph 的智能代理（Agent）演示项目，展示了如何使用 LangChain 构建功能丰富的 AI 代理系统。
 
+**参考**: [为什么复杂AI项目要用LangChain？](https://mp.weixin.qq.com/s/CJAC5ETbIboL5HdlUl9G0g)
+
+
+
 ## 项目概述
 
 本项目包含多个示例，逐步展示了 LangChain 的核心功能，从基础的代理构建到高级的记忆管理、中间件集成等。项目使用 DeepSeek 和 Ollama 作为 LLM 提供商，并集成了多种工具和功能。
@@ -180,7 +184,7 @@ def your_custom_tool(param: str) -> str:
 
 3. **导入错误**
    - 确保已安装所有依赖：`pip install -r ../requirements.txt`
-   - 检查 Python 版本（建议 Python 3.9+）
+   - 检查 Python 版本（建议 Python 3.10+）
 
 ### 调试建议
 
