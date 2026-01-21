@@ -64,7 +64,7 @@ TAVILY_API_KEY="your_tavily_api_key"
 POSTGRESQL_CONN="postgresql://username:password@host:5432/database"
 
 # Ollama 配置（可选）
-OLLAMA_API_KEY="ollama"  # Ollama 不需要真正的 API key
+OLLAMA_API_KEY="ollama"  # Ollama 默认不使用API key
 ```
 
 ### 3. 数据库设置（可选，用于长期记忆）
